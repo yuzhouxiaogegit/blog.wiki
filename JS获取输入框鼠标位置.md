@@ -2,7 +2,8 @@
 
 代码调用示例（支持IE）：
 
-	<!DOCTYPE html>
+```html
+     <!DOCTYPE html>
 	<html lang="en">
 	<head>
 	    <meta charset="UTF-8">
@@ -38,4 +39,5 @@
 	      
 	</body>
 	</html>
+```
  

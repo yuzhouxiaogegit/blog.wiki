@@ -14,6 +14,7 @@
 * [微信小程序自定义数据加载中](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E5%8A%A0%E8%BD%BD%E4%B8%AD)
 * [js数据加密解密方法实现](https://github.com/yuzhouxiaogegit/blog/wiki/js%E6%95%B0%E6%8D%AE%E5%8A%A0%E5%AF%86%E8%A7%A3%E5%AF%86%E6%96%B9%E6%B3%95%E5%AE%9E%E7%8E%B0)
 * [js计算两个经纬度之间的距离](https://github.com/yuzhouxiaogegit/blog/wiki/js%E8%AE%A1%E7%AE%97%E4%B8%A4%E4%B8%AA%E7%BB%8F%E7%BA%AC%E5%BA%A6%E4%B9%8B%E9%97%B4%E7%9A%84%E8%B7%9D%E7%A6%BB)
+* [js获取页面路径的参数方法](https://github.com/yuzhouxiaogegit/blog/wiki/js%E8%8E%B7%E5%8F%96%E9%A1%B5%E9%9D%A2%E8%B7%AF%E5%BE%84%E7%9A%84%E5%8F%82%E6%95%B0%E6%96%B9%E6%B3%95)
 
 </details>
 

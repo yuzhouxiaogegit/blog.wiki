@@ -1,14 +1,7 @@
 ## 软件
+* 发发打发
+## JS
 
-## 技术
->  JS
-> >  fasdf
-> >  fasdf
+## nginx
 
-
-> * nginx
-
-
-> * linux
-
-> * php
+## linux

@@ -30,6 +30,8 @@
 * [wp super cache缓存插件伪静态配置](https://github.com/yuzhouxiaogegit/blog/wiki/wp-super-cache%E7%BC%93%E5%AD%98%E6%8F%92%E4%BB%B6%E4%BC%AA%E9%9D%99%E6%80%81%E9%85%8D%E7%BD%AE)
 * [nginx常用的静态文件缓存设置](https://github.com/yuzhouxiaogegit/blog/wiki/nginx%E5%B8%B8%E7%94%A8%E7%9A%84%E9%9D%99%E6%80%81%E6%96%87%E4%BB%B6%E7%BC%93%E5%AD%98%E8%AE%BE%E7%BD%AE)
 * [防盗链配置](https://github.com/yuzhouxiaogegit/blog/wiki/%E9%98%B2%E7%9B%97%E9%93%BE%E9%85%8D%E7%BD%AE)
+* [js字符串去重方法支持数组，数字](https://github.com/yuzhouxiaogegit/blog/wiki/js%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%8E%BB%E9%87%8D%E6%96%B9%E6%B3%95%E6%94%AF%E6%8C%81%E6%95%B0%E7%BB%84%EF%BC%8C%E6%95%B0%E5%AD%97)
+
 
 </details>
 

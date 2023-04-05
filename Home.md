@@ -38,6 +38,7 @@
 * [打印文字颜色方法](https://github.com/yuzhouxiaogegit/blog/wiki/%E6%89%93%E5%8D%B0%E6%96%87%E5%AD%97%E9%A2%9C%E8%89%B2%E6%96%B9%E6%B3%95)
 * [删除整个系统中的php文件](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%88%A0%E9%99%A4%E6%95%B4%E4%B8%AA%E7%B3%BB%E7%BB%9F%E4%B8%AD%E7%9A%84php%E6%96%87%E4%BB%B6)
 * [vless websocket tls nginx 安装教程](https://github.com/yuzhouxiaogegit/blog/wiki/vless---websocket---tls---nginx-%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)
+* [开源压力测试工具（siege）](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%BC%80%E6%BA%90%E5%8E%8B%E5%8A%9B%E6%B5%8B%E8%AF%95%E5%B7%A5%E5%85%B7%EF%BC%88siege%EF%BC%89)
 
 </details>
 

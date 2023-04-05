@@ -17,6 +17,7 @@
 * [el tree生成唯一索引，通过索引值回溯到父级](https://github.com/yuzhouxiaogegit/blog/wiki/el-tree%E7%94%9F%E6%88%90%E5%94%AF%E4%B8%80%E7%B4%A2%E5%BC%95%EF%BC%8C%E9%80%9A%E8%BF%87%E7%B4%A2%E5%BC%95%E5%80%BC%E5%9B%9E%E6%BA%AF%E5%88%B0%E7%88%B6%E7%BA%A7)
 * [js中用setTimeout方式实现setinterval功能](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B8%AD%E7%94%A8setTimeout%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0setinterval%E5%8A%9F%E8%83%BD)
 * [js之数组对象排序【选择排序法】](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B9%8B%E6%95%B0%E7%BB%84%E5%AF%B9%E8%B1%A1%E6%8E%92%E5%BA%8F%E3%80%90%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F%E6%B3%95%E3%80%91)
+* [js修改json对象中的key](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%BF%AE%E6%94%B9json%E5%AF%B9%E8%B1%A1%E4%B8%AD%E7%9A%84key)
 
 </details>
 

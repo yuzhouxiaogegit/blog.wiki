@@ -28,7 +28,7 @@
 
 </details>
 
-<details open>
+<details>
   <summary>
   nginx
   </summary>
@@ -40,7 +40,7 @@
 
 </details>
 
-<details open>
+<details >
   <summary>
   linux
   </summary>

@@ -18,6 +18,7 @@
 * [js中用setTimeout方式实现setinterval功能](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B8%AD%E7%94%A8setTimeout%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0setinterval%E5%8A%9F%E8%83%BD)
 * [js之数组对象排序【选择排序法】](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B9%8B%E6%95%B0%E7%BB%84%E5%AF%B9%E8%B1%A1%E6%8E%92%E5%BA%8F%E3%80%90%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F%E6%B3%95%E3%80%91)
 * [js修改json对象中的key](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%BF%AE%E6%94%B9json%E5%AF%B9%E8%B1%A1%E4%B8%AD%E7%9A%84key)
+* [js字符串去重方法支持数组，数字](https://github.com/yuzhouxiaogegit/blog/wiki/js%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%8E%BB%E9%87%8D%E6%96%B9%E6%B3%95%E6%94%AF%E6%8C%81%E6%95%B0%E7%BB%84%EF%BC%8C%E6%95%B0%E5%AD%97)
 
 </details>
 

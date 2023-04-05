@@ -8,6 +8,7 @@
   * [JS获取输入框鼠标位置](https://github.com/yuzhouxiaogegit/blog/wiki/JS%E8%8E%B7%E5%8F%96%E8%BE%93%E5%85%A5%E6%A1%86%E9%BC%A0%E6%A0%87%E4%BD%8D%E7%BD%AE)
   * [字符串超出省略号显示](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%B6%85%E5%87%BA%E7%9C%81%E7%95%A5%E5%8F%B7%E6%98%BE%E7%A4%BA)
   * [身份信息脱敏处理](https://github.com/yuzhouxiaogegit/blog/wiki/%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E8%84%B1%E6%95%8F%E5%A4%84%E7%90%86)
+  * [vue动态初始化data方法](https://github.com/yuzhouxiaogegit/blog/wiki/vue%E5%8A%A8%E6%80%81%E5%88%9D%E5%A7%8B%E5%8C%96data%E6%96%B9%E6%B3%95)
 
 </details>
 

@@ -1,6 +1,6 @@
 # 目录分类
 
-<details >
+<details>
   <summary>
   前端
   </summary>
@@ -13,12 +13,22 @@
 * [模拟textarea效果高度自适应](https://github.com/yuzhouxiaogegit/blog/wiki/%E6%A8%A1%E6%8B%9Ftextarea%E6%95%88%E6%9E%9C%E9%AB%98%E5%BA%A6%E8%87%AA%E9%80%82%E5%BA%94)
 * [微信小程序自定义数据加载中](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E5%8A%A0%E8%BD%BD%E4%B8%AD)
 * [js数据加密解密方法实现](https://github.com/yuzhouxiaogegit/blog/wiki/js%E6%95%B0%E6%8D%AE%E5%8A%A0%E5%AF%86%E8%A7%A3%E5%AF%86%E6%96%B9%E6%B3%95%E5%AE%9E%E7%8E%B0)
-* [js计算两个经纬度之间的距离](https://github.com/yuzhouxiaogegit/blog/wiki/js%E8%AE%A1%E7%AE%97%E4%B8%A4%E4%B8%AA%E7%BB%8F%E7%BA%AC%E5%BA%A6%E4%B9%8B%E9%97%B4%E7%9A%84%E8%B7%9D%E7%A6%BB)
 * [js获取页面路径的参数方法](https://github.com/yuzhouxiaogegit/blog/wiki/js%E8%8E%B7%E5%8F%96%E9%A1%B5%E9%9D%A2%E8%B7%AF%E5%BE%84%E7%9A%84%E5%8F%82%E6%95%B0%E6%96%B9%E6%B3%95)
+* [el tree生成唯一索引，通过索引值回溯到父级](https://github.com/yuzhouxiaogegit/blog/wiki/el-tree%E7%94%9F%E6%88%90%E5%94%AF%E4%B8%80%E7%B4%A2%E5%BC%95%EF%BC%8C%E9%80%9A%E8%BF%87%E7%B4%A2%E5%BC%95%E5%80%BC%E5%9B%9E%E6%BA%AF%E5%88%B0%E7%88%B6%E7%BA%A7)
+* [js中用setTimeout方式实现setinterval功能](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B8%AD%E7%94%A8setTimeout%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0setinterval%E5%8A%9F%E8%83%BD)
+* [js之数组对象排序【选择排序法】](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B9%8B%E6%95%B0%E7%BB%84%E5%AF%B9%E8%B1%A1%E6%8E%92%E5%BA%8F%E3%80%90%E9%80%89%E6%8B%A9%E6%8E%92%E5%BA%8F%E6%B3%95%E3%80%91)
+* [js修改json对象中的key](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%BF%AE%E6%94%B9json%E5%AF%B9%E8%B1%A1%E4%B8%AD%E7%9A%84key)
+* [js字符串去重方法支持数组，数字](https://github.com/yuzhouxiaogegit/blog/wiki/js%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%8E%BB%E9%87%8D%E6%96%B9%E6%B3%95%E6%94%AF%E6%8C%81%E6%95%B0%E7%BB%84%EF%BC%8C%E6%95%B0%E5%AD%97)
+* [js扁平化json和array【递归方式处理】](https://github.com/yuzhouxiaogegit/blog/wiki/js%E6%89%81%E5%B9%B3%E5%8C%96json%E5%92%8Carray%E3%80%90%E9%80%92%E5%BD%92%E6%96%B9%E5%BC%8F%E5%A4%84%E7%90%86%E3%80%91)
+* [js模拟百度搜索方法【字符串搜索】](https://github.com/yuzhouxiaogegit/blog/wiki/js%E6%A8%A1%E6%8B%9F%E7%99%BE%E5%BA%A6%E6%90%9C%E7%B4%A2%E6%96%B9%E6%B3%95%E3%80%90%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%90%9C%E7%B4%A2%E3%80%91)
+* [js计算两个经纬度之间的距离](https://github.com/yuzhouxiaogegit/blog/wiki/js%E8%AE%A1%E7%AE%97%E4%B8%A4%E4%B8%AA%E7%BB%8F%E7%BA%AC%E5%BA%A6%E4%B9%8B%E9%97%B4%E7%9A%84%E8%B7%9D%E7%A6%BB)
+* [前端开发之防抖和节流函数](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%89%8D%E7%AB%AF%E5%BC%80%E5%8F%91%E4%B9%8B%E9%98%B2%E6%8A%96%E5%92%8C%E8%8A%82%E6%B5%81%E5%87%BD%E6%95%B0)
+* [微信小程序之数组对象排序【冒泡排序】](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E4%B9%8B%E6%95%B0%E7%BB%84%E5%AF%B9%E8%B1%A1%E6%8E%92%E5%BA%8F%E3%80%90%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F%E3%80%91)
+* [微信小程序监听属性变化方法](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%BE%AE%E4%BF%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%9B%91%E5%90%AC%E5%B1%9E%E6%80%A7%E5%8F%98%E5%8C%96%E6%96%B9%E6%B3%95)
 
 </details>
 
-<details >
+<details>
   <summary>
   nginx
   </summary>

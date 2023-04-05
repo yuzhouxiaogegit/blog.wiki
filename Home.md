@@ -15,6 +15,7 @@
 * [js数据加密解密方法实现](https://github.com/yuzhouxiaogegit/blog/wiki/js%E6%95%B0%E6%8D%AE%E5%8A%A0%E5%AF%86%E8%A7%A3%E5%AF%86%E6%96%B9%E6%B3%95%E5%AE%9E%E7%8E%B0)
 * [js获取页面路径的参数方法](https://github.com/yuzhouxiaogegit/blog/wiki/js%E8%8E%B7%E5%8F%96%E9%A1%B5%E9%9D%A2%E8%B7%AF%E5%BE%84%E7%9A%84%E5%8F%82%E6%95%B0%E6%96%B9%E6%B3%95)
 * [el tree生成唯一索引，通过索引值回溯到父级](https://github.com/yuzhouxiaogegit/blog/wiki/el-tree%E7%94%9F%E6%88%90%E5%94%AF%E4%B8%80%E7%B4%A2%E5%BC%95%EF%BC%8C%E9%80%9A%E8%BF%87%E7%B4%A2%E5%BC%95%E5%80%BC%E5%9B%9E%E6%BA%AF%E5%88%B0%E7%88%B6%E7%BA%A7)
+* [js中用setTimeout方式实现setinterval功能](https://github.com/yuzhouxiaogegit/blog/wiki/js%E4%B8%AD%E7%94%A8setTimeout%E6%96%B9%E5%BC%8F%E5%AE%9E%E7%8E%B0setinterval%E5%8A%9F%E8%83%BD)
 
 </details>
 

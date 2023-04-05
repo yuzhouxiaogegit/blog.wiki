@@ -40,7 +40,7 @@
   </summary>
 
   * [firewall常用命令](https://github.com/yuzhouxiaogegit/blog/wiki/firewall%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
-  * [1.2  定制 Grafana 首页](chapterF-01-Analytics-Platform/F-1.2-change-the-default-home-dashboard.md)
+  * [获取github 项目中的版本号](https://github.com/yuzhouxiaogegit/blog/wiki/%E8%8E%B7%E5%8F%96github-%E9%A1%B9%E7%9B%AE%E4%B8%AD%E7%9A%84%E7%89%88%E6%9C%AC%E5%8F%B7)
   * [小结](chapterF-01-Analytics-Platform/END.md)
 
 </details>

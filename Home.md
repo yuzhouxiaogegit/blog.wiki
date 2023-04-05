@@ -1,1 +1,49 @@
-Home
+# 目录分类
+
+<details>
+  <summary> 
+  前端
+  </summary>
+
+  * [JS获取输入框鼠标位置](https://github.com/yuzhouxiaogegit/blog/wiki/JS%E8%8E%B7%E5%8F%96%E8%BE%93%E5%85%A5%E6%A1%86%E9%BC%A0%E6%A0%87%E4%BD%8D%E7%BD%AE)
+  * [字符串超出省略号显示](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%B6%85%E5%87%BA%E7%9C%81%E7%95%A5%E5%8F%B7%E6%98%BE%E7%A4%BA)
+  * [身份信息脱敏处理](https://github.com/yuzhouxiaogegit/blog/wiki/%E8%BA%AB%E4%BB%BD%E4%BF%A1%E6%81%AF%E8%84%B1%E6%95%8F%E5%A4%84%E7%90%86)
+  * [vue动态初始化data方法](https://github.com/yuzhouxiaogegit/blog/wiki/vue%E5%8A%A8%E6%80%81%E5%88%9D%E5%A7%8B%E5%8C%96data%E6%96%B9%E6%B3%95)
+
+</details>
+
+<details>
+  <summary> 
+  软件
+  </summary>
+
+  * [1.1  什么是 Grafana](chapterF-01-Analytics-Platform/F-1.1-what-is-grafana.md)
+  * [1.2  定制 Grafana 首页](chapterF-01-Analytics-Platform/F-1.2-change-the-default-home-dashboard.md)
+  * [小结](chapterF-01-Analytics-Platform/END.md)
+</details>
+
+<details>
+  <summary> 
+  nginx
+  </summary>
+
+  * [匹配所有js和css文件重写到指定目录且只保留](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%8C%B9%E9%85%8D%E6%89%80%E6%9C%89js%E5%92%8Ccss%E6%96%87%E4%BB%B6%E9%87%8D%E5%86%99%E5%88%B0%E6%8C%87%E5%AE%9A%E7%9B%AE%E5%BD%95%E4%B8%94%E5%8F%AA%E4%BF%9D%E7%95%99%E6%96%87%E4%BB%B6%E5%90%8D)
+  * [wp super cache缓存插件伪静态配置](https://github.com/yuzhouxiaogegit/blog/wiki/wp-super-cache%E7%BC%93%E5%AD%98%E6%8F%92%E4%BB%B6%E4%BC%AA%E9%9D%99%E6%80%81%E9%85%8D%E7%BD%AE)
+  * [nginx常用的静态文件缓存设置](https://github.com/yuzhouxiaogegit/blog/wiki/nginx%E5%B8%B8%E7%94%A8%E7%9A%84%E9%9D%99%E6%80%81%E6%96%87%E4%BB%B6%E7%BC%93%E5%AD%98%E8%AE%BE%E7%BD%AE)
+
+* [防盗链配置](https://github.com/yuzhouxiaogegit/blog/wiki/%E9%98%B2%E7%9B%97%E9%93%BE%E9%85%8D%E7%BD%AE)
+
+</details>
+
+<details>
+  <summary> 
+  linux
+  </summary>
+
+  * [firewall常用命令](https://github.com/yuzhouxiaogegit/blog/wiki/firewall%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4)
+  * [获取github 项目中的版本号](https://github.com/yuzhouxiaogegit/blog/wiki/%E8%8E%B7%E5%8F%96github-%E9%A1%B9%E7%9B%AE%E4%B8%AD%E7%9A%84%E7%89%88%E6%9C%AC%E5%8F%B7)
+  * [打印文字颜色方法](https://github.com/yuzhouxiaogegit/blog/wiki/%E6%89%93%E5%8D%B0%E6%96%87%E5%AD%97%E9%A2%9C%E8%89%B2%E6%96%B9%E6%B3%95)
+  * [删除整个系统中的php文件](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%88%A0%E9%99%A4%E6%95%B4%E4%B8%AA%E7%B3%BB%E7%BB%9F%E4%B8%AD%E7%9A%84php%E6%96%87%E4%BB%B6)
+  * [vless websocket tls nginx 安装教程](https://github.com/yuzhouxiaogegit/blog/wiki/vless---websocket---tls---nginx-%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)
+
+</details>

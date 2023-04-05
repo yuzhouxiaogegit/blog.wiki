@@ -1,6 +1,6 @@
 # 目录分类
 
-<details>
+<details open>
   <summary>
   前端
   </summary>

@@ -1,6 +1,6 @@
 # 目录分类
 
-<details>
+<details open>
   <summary> 
   前端
   </summary>
@@ -12,7 +12,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary> 
   软件
   </summary>
@@ -22,7 +22,7 @@
   * [小结](chapterF-01-Analytics-Platform/END.md)
 </details>
 
-<details>
+<details open>
   <summary> 
   nginx
   </summary>
@@ -35,7 +35,7 @@
 
 </details>
 
-<details>
+<details open>
   <summary> 
   linux
   </summary>

@@ -57,5 +57,6 @@
   * [免费CDN服务商cloudflare](https://www.cloudflare.com/zh-cn)
   * [FinalShell SSH工具](http://www.hostbuf.com/t/988.html)
   * [海外版本宝塔](https://www.aapanel.com/new/download.html#install)
+  * [ssl证书一键生成脚本](https://github.com/acmesh-official/acme.sh)
 
 </details>

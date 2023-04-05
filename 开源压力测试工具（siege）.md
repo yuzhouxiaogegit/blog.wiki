@@ -53,7 +53,7 @@ tar zxvf ./siege-latest.tar.gz
 第八步把文档拷贝当前根目录下：
 
  ```sh
- cp cp doc/siegerc ~/.siegerc
+ cp doc/siegerc ~/.siegerc
  ```
 
 第九步骤查看siege安装版本

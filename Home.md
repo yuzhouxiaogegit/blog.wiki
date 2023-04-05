@@ -16,17 +16,6 @@
 
 <details open>
   <summary>
-  软件
-  </summary>
-
-* [1.1  什么是 Grafana](chapterF-01-Analytics-Platform/F-1.1-what-is-grafana.md)
-* [1.2  定制 Grafana 首页](chapterF-01-Analytics-Platform/F-1.2-change-the-default-home-dashboard.md)
-* [小结](chapterF-01-Analytics-Platform/END.md)
-
-</details>
-
-<details open>
-  <summary>
   nginx
   </summary>
 
@@ -56,5 +45,14 @@
   </summary>
 
 * [实用网站](https://github.com/yuzhouxiaogegit/blog/wiki/%E7%BD%91%E7%AB%99%E8%AE%B0%E5%BD%95)
+
+</details>
+
+<details>
+  <summary>
+  软件
+  </summary>
+
+* [windows系统激活命令](https://github.com/yuzhouxiaogegit/blog/wiki/windows%E7%B3%BB%E7%BB%9F%E6%BF%80%E6%B4%BB%E5%91%BD%E4%BB%A4)
 
 </details>

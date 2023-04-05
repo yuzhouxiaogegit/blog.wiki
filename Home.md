@@ -52,13 +52,5 @@
   网站记录
   </summary>
 
-  * [手机短信接码平台](https://sms-activate.org/#)
-  * [免费CDN服务商cloudflare](https://www.cloudflare.com/zh-cn)
-  * [FinalShell SSH工具](http://www.hostbuf.com/t/988.html)
-  * [海外版本宝塔](https://www.aapanel.com/new/download.html#install)
-  * [ssl证书一键生成脚本(acme.sh)](https://github.com/acmesh-official/acme.sh)
-  * [windows家庭版转为专业版密钥key](https://learn.microsoft.com/zh-cn/windows-server/get-started/kms-client-activation-keys)
-  * [Linux命令大全(手册)](https://www.linuxcool.com/)
-  * [图片在线压缩(tinypng)](https://tinypng.com/)
-
+  * [实用网站](https://github.com/yuzhouxiaogegit/blog/wiki/%E7%BD%91%E7%AB%99%E8%AE%B0%E5%BD%95)
 </details>

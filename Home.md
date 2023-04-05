@@ -57,5 +57,6 @@
   * [FinalShell SSH工具](http://www.hostbuf.com/t/988.html)
   * [海外版本宝塔](https://www.aapanel.com/new/download.html#install)
   * [ssl证书一键生成脚本](https://github.com/acmesh-official/acme.sh)
+  * [windows家庭版转为专业版密钥key](https://learn.microsoft.com/zh-cn/windows-server/get-started/kms-client-activation-keys)
 
 </details>

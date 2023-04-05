@@ -60,5 +60,6 @@
 
 * [windows系统激活命令](https://github.com/yuzhouxiaogegit/blog/wiki/windows%E7%B3%BB%E7%BB%9F%E6%BF%80%E6%B4%BB%E5%91%BD%E4%BB%A4)
 * [批量修改文件名方法](https://github.com/yuzhouxiaogegit/blog/wiki/%E6%89%B9%E9%87%8F%E4%BF%AE%E6%94%B9%E6%96%87%E4%BB%B6%E5%90%8D%E6%96%B9%E6%B3%95)
+* [frp远程桌面部署](https://github.com/yuzhouxiaogegit/blog/wiki/frp%E8%BF%9C%E7%A8%8B%E6%A1%8C%E9%9D%A2%E9%83%A8%E7%BD%B2)
 
 </details>

@@ -27,7 +27,7 @@
   </summary>
 
   * [匹配所有js和css文件重写到指定目录且只保留](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%8C%B9%E9%85%8D%E6%89%80%E6%9C%89js%E5%92%8Ccss%E6%96%87%E4%BB%B6%E9%87%8D%E5%86%99%E5%88%B0%E6%8C%87%E5%AE%9A%E7%9B%AE%E5%BD%95%E4%B8%94%E5%8F%AA%E4%BF%9D%E7%95%99%E6%96%87%E4%BB%B6%E5%90%8D)
-  * [1.2  定制 Grafana 首页](chapterF-01-Analytics-Platform/F-1.2-change-the-default-home-dashboard.md)
+  * [wp super cache缓存插件伪静态配置](https://github.com/yuzhouxiaogegit/blog/wiki/wp-super-cache%E7%BC%93%E5%AD%98%E6%8F%92%E4%BB%B6%E4%BC%AA%E9%9D%99%E6%80%81%E9%85%8D%E7%BD%AE)
   * [小结](chapterF-01-Analytics-Platform/END.md)
 </details>
 

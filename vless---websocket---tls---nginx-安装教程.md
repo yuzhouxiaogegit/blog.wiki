@@ -1,5 +1,11 @@
 **vless + websocket + tls + nginx 安装教程**
 
+# 一键安装脚本（xray）手写脚本
+```code
+wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray__install.sh && chmod +x xray__install.sh
+./xray__install.sh
+```
+
 ### 一键安装脚本（xray）官方脚本
 ```code
 bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release.sh)" @ install

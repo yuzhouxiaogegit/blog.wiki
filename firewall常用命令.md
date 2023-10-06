@@ -1,4 +1,4 @@
-**端口屏蔽脚本**
+**非80和443端口屏蔽，允许特定ip通过防火墙脚本**
 ```sh
 wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/port_blocking.sh && chmod +x port_blocking.sh
 ./port_blocking.sh

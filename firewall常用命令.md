@@ -1,3 +1,8 @@
+**端口屏蔽脚本**
+```sh
+wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/port_blocking.sh && chmod +x port_blocking.sh
+./port_blocking.sh
+```
 **firewall常用命令**
 ```sh
 yum install -y firewalld # 安装防火墙

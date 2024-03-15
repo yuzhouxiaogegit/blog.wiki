@@ -58,6 +58,7 @@
 * [centos7永久静止使用ipv6](https://github.com/yuzhouxiaogegit/blog/wiki/centos7%E6%B0%B8%E4%B9%85%E9%9D%99%E6%AD%A2%E4%BD%BF%E7%94%A8ipv6)
 * [修改ssh端口](https://github.com/yuzhouxiaogegit/blog/wiki/%E4%BF%AE%E6%94%B9ssh%E7%AB%AF%E5%8F%A3)
 * [ssl证书申请](https://github.com/yuzhouxiaogegit/blog/wiki/ssl%E8%AF%81%E4%B9%A6%E5%85%8D%E8%B4%B9%E7%94%B3%E8%AF%B7)
+* [安装可道云](https://github.com/yuzhouxiaogegit/blog/wiki/%E5%8F%AF%E9%81%93%E4%BA%91%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B)
 
 </details>
 

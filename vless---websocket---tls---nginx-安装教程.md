@@ -1,9 +1,14 @@
 **vless + websocket + tls + nginx 安装教程**
 
-# 一键安装脚本（xray）手写脚本
+# 一键安装脚本（xray + ws）手写脚本
 ```code
-wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray__install.sh && chmod +x xray__install.sh
-./xray__install.sh
+wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_ws_install.sh && chmod +x xray_ws_install.sh
+./xray_ws_install.sh
+```
+# 一键安装脚本（xray + xhttp + reality）手写脚本
+```code
+wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_xhttp_reality_install.sh && chmod +x xray_xhttp_reality_install.sh
+./xray_xhttp_reality_install.sh
 ```
 
 ### 一键安装脚本（xray）官方脚本

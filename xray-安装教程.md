@@ -10,6 +10,14 @@ wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_ws_in
 wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_xhttp_reality_install.sh && chmod +x xray_xhttp_reality_install.sh
 ./xray_xhttp_reality_install.sh
 ```
+# macos 客户端软件
+[macos 客户端软件下载地址](https://github.com/2dust/v2rayN/releases)
+
+### v2rayN Mac版打开时如果提示“v2rayN已损坏，无法打开”，请在终端窗口运行以下命令
+```code
+xattr -cr /Applications/v2rayN.app
+```
+
 
 ### 一键安装脚本（xray）官方脚本
 ```code

@@ -1,4 +1,4 @@
-**vless + websocket + tls + nginx 安装教程**
+**xray 安装教程**
 
 # 一键安装脚本（xray + ws）手写脚本
 ```code

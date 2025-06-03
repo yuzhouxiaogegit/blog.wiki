@@ -2,13 +2,11 @@
 
 # 一键安装脚本（xray + ws）手写脚本
 ```code
-wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_ws_install.sh && chmod +x xray_ws_install.sh
-./xray_ws_install.sh
+wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_ws_install.sh && bash xray_ws_install.sh
 ```
 # 一键安装脚本（xray + xhttp + reality）手写脚本
 ```code
-wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_xhttp_reality_install.sh && chmod +x xray_xhttp_reality_install.sh
-./xray_xhttp_reality_install.sh
+curl -Lo xray.sh https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xhttp.sh && bash xray.sh
 ```
 # macos 客户端软件
 [macos 客户端软件下载地址](https://github.com/2dust/v2rayN/releases)

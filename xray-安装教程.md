@@ -8,6 +8,11 @@ wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_ws_in
 ```code
 curl -Lo xray.sh https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xhttp.sh && bash xray.sh
 ```
+# bbr 加速脚本
+```code
+bash <(curl -Lso- https://git.io/kernel.sh)
+```
+
 # macos 客户端软件
 [macos 客户端软件下载地址](https://github.com/2dust/v2rayN/releases)
 

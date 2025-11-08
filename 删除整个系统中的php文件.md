@@ -10,3 +10,11 @@ systemctl stop aliyun.service
 ```sh
 find / -iname aliyun* | xargs rm -rf
 ```
+**阿里云ECS服务器，请在服务器上以root权限执行以下命令**
+```sh
+wget "http://update2.aegis.aliyun.com/download/uninstall.sh" && chmod +x uninstall.sh && ./uninstall.sh
+```
+**非阿里云服务器，请在服务器上以root权限执行以下命令**
+```sh
+wget "http://update.aegis.aliyun.com/download/uninstall.sh" && chmod +x uninstall.sh && ./uninstall.sh
+```

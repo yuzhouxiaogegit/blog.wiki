@@ -12,6 +12,10 @@ curl -Lo xray.sh https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/fil
 ```code
 bash <(curl -Lso- https://git.io/kernel.sh)
 ```
+# gost 一键安装脚本
+```code
+wget --no-check-certificate -O gost.sh https://raw.githubusercontent.com/KANIKIG/Multi-EasyGost/master/gost.sh && chmod +x gost.sh && ./gost.sh
+```
 
 # macos 客户端软件
 [macos 客户端软件下载地址](https://github.com/2dust/v2rayN/releases)

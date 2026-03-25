@@ -6,7 +6,7 @@ wget https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xray_ws_in
 ```
 # 一键安装脚本（xray + xhttp + reality）手写脚本
 ```code
-curl -Lo xray.sh https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xhttp.sh && bash xray.sh
+(curl -sLo xray.sh https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xhttp.sh || wget -qO xray.sh https://raw.githubusercontent.com/yuzhouxiaogegit/blog/main/file/xhttp.sh) && bash xray.sh
 ```
 # bbr 加速脚本
 ```code

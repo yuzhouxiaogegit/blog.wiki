@@ -56,9 +56,7 @@ cd /usr/local/etc/xray
         "network": "ws",
         "wsSettings": {
           "path": "/ray", // 代理服务器的路径，自行修改
-          "headers": {
-            "Host": "baidu.com" // 当前代理服务器的域名，自行修改
-          }
+          "host": "baidu.com" // 当前代理服务器的域名，自行修改
         }
       }
     }

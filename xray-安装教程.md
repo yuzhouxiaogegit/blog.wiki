@@ -102,14 +102,28 @@ sudo systemctl stop xray
 
 ```code
 location /ray { 
-        # ================= 协议嗅探拦截 (已注释) =================
-        # 说明：如果你只跑纯 WebSocket，可以取消下面三行的注释来防止主动探测。
-        # 警告：如果你要跑 xHTTP (SplitHTTP)，绝对不能取消注释，否则 xHTTP 流量会被重定向到首页！
-        # if ($http_upgrade != "websocket") { 
-        #     rewrite ^(.*)$ https://$host;
-        # }
+        # ================= 主动防御拦截逻辑 =================
+        # 默认判定为非法请求 (0)
+        set $is_valid 0;
 
-        # 指向你的 Xray 后端端口 (注意修改为你实际的端口)
+        # 1. 如果是合法的 WebSocket 请求，放行 (标记为 1)
+        if ($http_upgrade = "websocket") {
+            set $is_valid 1;
+        }
+
+        # 2. 如果是合法的 xHTTP 请求 (检查自定义暗号)，放行 (标记为 1)
+        # 这里的 x-my-secret 和 123456 请自行替换成更复杂的字母数字组合
+        if ($http_x_my_secret = "123456") {
+            set $is_valid 1;
+        }
+
+        # 3. 如果既不是 WSS，也没有正确的 xHTTP 暗号，直接重定向到首页
+        if ($is_valid = 0) {
+            rewrite ^(.*)$ https://$host;
+        }
+        # ====================================================
+
+        # 指向你的 Xray 后端端口
         proxy_pass http://127.0.0.1:10080; 
         
         # ---------------- 通用反代标准配置 ----------------
@@ -120,20 +134,15 @@ location /ray {
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 
         # ---------------- WebSocket 兼容层 ----------------
-        # 即使是 xHTTP 流量，带上这两行也不会报错，Nginx 会自动透传
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "upgrade";
 
-        # ---------------- xHTTP 核心优化层 (兼顾提速 WS) ----------------
-        # 彻底关闭缓冲，实现极低延迟的流式传输 (xHTTP 刚需)
+        # ---------------- xHTTP 核心优化层 ----------------
         proxy_buffering off;
         proxy_request_buffering off;
-        
-        # 开启分块传输 (xHTTP 刚需)
         chunked_transfer_encoding on;
         
         # ---------------- 长连接保活层 ----------------
-        # 维持 1 小时不断线，防止看视频或 SSH 挂机时被 Nginx 掐断
         proxy_connect_timeout 60s;
         proxy_send_timeout 3600s;
         proxy_read_timeout 3600s;

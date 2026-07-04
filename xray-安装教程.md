@@ -112,8 +112,8 @@ location /ray {
         }
 
         # 2. 如果是合法的 xHTTP 请求 (检查自定义暗号)，放行 (标记为 1)
-        # 这里的 x-my-secret 和 123456 请自行替换成更复杂的字母数字组合
-        if ($http_x_my_secret = "123456") {
+        # 这里的 x_api_key 和 123456 请自行替换成更复杂的字母数字组合
+        if ($http_x_api_key = "123456") {
             set $is_valid 1;
         }
 

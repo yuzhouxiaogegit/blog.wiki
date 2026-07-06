@@ -122,11 +122,7 @@ cd /usr/local/etc/xray
         "type": "field",
         "outboundTag": "blocked",
         "domain": [
-          "geosite:category-ads-all",
-          "geosite:category-metrics",
-          "geosite:malware",
-          "geosite:phishing",
-          "geosite:cryptominer"
+          "geosite:category-ads-all"
         ]
       },
       {

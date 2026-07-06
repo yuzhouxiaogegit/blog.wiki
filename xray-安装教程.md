@@ -34,39 +34,110 @@ bash -c "$(curl -L https://github.com/XTLS/Xray-install/raw/main/install-release
 ```code
 cd /usr/local/etc/xray
 ```
-### 配置文件内容为
+### xray 基础配置信息
 ```code
 {
+  "log": {
+    "loglevel": "warning"
+  },
+  "dns": {
+    "servers": [
+      "8.8.8.8",
+      "8.8.4.4",
+      "1.1.1.1",
+      "1.0.0.1",
+      "208.67.222.222",
+      "localhost"
+    ]
+  },
+  "stats": {},
+  "api": {
+    "tag": "api",
+    "services": [
+      "StatsService"
+    ]
+  },
+  "policy": {
+    "levels": {
+      "0": {
+        "statsUserUplink": true,
+        "statsUserDownlink": true
+      }
+    },
+    "system": {
+      "statsInboundUplink": true,
+      "statsInboundDownlink": true,
+      "statsOutboundUplink": true,
+      "statsOutboundDownlink": true
+    }
+  },
   "inbounds": [
     {
-      "port": 10000, // 修改端口
-      "listen": "127.0.0.1",
-      "protocol": "vless",
-      "settings": {
-        "decryption": "none",
-        "clients": [
-          {
-            "id": "76264082-4d96-4024-83d1-0aaa64d635e6", // uuid 自行修改
-            "level": 9,
-            "alterId": 19
-          }
+      "tag": "proxy",
+      "listen": "{{ PROXY_LISTEN }}",
+      "port": {{ PROXY_PORT }},
+      "protocol": "{{ PROXY_PROTOCOL }}",
+      "settings": {{ PROXY_SETTINGS }},
+      "streamSettings": {{ PROXY_STREAM_SETTINGS }},
+      "sniffing": {
+        "enabled": true,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
         ]
-      },
-      "streamSettings": {
-        "network": "ws",
-        "wsSettings": {
-          "path": "/ray", // 代理服务器的路径，自行修改
-          "host": "baidu.com" // 当前代理服务器的域名，自行修改
-        }
       }
+    },
+    {
+      "listen": "127.0.0.1",
+      "port": 10085,
+      "protocol": "dokodemo-door",
+      "settings": {
+        "address": "127.0.0.1"
+      },
+      "tag": "api"
     }
   ],
   "outbounds": [
     {
+      "tag": "direct",
       "protocol": "freedom",
       "settings": {}
+    },
+    {
+      "tag": "blocked",
+      "protocol": "blackhole",
+      "settings": {}
+    },
+    {
+      "tag": "api",
+      "protocol": "blackhole",
+      "settings": {}
     }
-  ]
+  ],
+  "routing": {
+    "domainStrategy": "AsIs",
+    "rules": [
+      {
+        "type": "field",
+        "outboundTag": "blocked",
+        "domain": [
+          "geosite:category-ads-all",
+          "geosite:category-metrics",
+          "geosite:malware",
+          "geosite:phishing",
+          "geosite:cryptominer"
+        ]
+      },
+      {
+        "type": "field",
+        "inboundTag": [
+          "api"
+        ],
+        "outboundTag": "api"
+      }
+    ]
+  }
 }
 ```
 ### 也可直接下载配置文件内容 config.json 到/usr/local/etc/xray目录下进行修改
@@ -101,30 +172,9 @@ sudo systemctl stop xray
 ### 配置nginx 转发
 
 ```code
-location /ray { 
-        # ================= 主动防御拦截逻辑 =================
-        # 默认判定为非法请求 (0)
-        set $is_valid 0;
-
-        # 1. 如果是合法的 WebSocket 请求，放行 (标记为 1)
-        if ($http_upgrade = "websocket") {
-            set $is_valid 1;
-        }
-
-        # 2. 如果是合法的 xHTTP 请求 (检查自定义暗号)，放行 (标记为 1)
-        # 这里的 x_api_key 和 123456 请自行替换成更复杂的字母数字组合
-        if ($http_x_api_key = "123456") {
-            set $is_valid 1;
-        }
-
-        # 3. 如果既不是 WSS，也没有正确的 xHTTP 暗号，直接重定向到首页
-        if ($is_valid = 0) {
-            rewrite ^(.*)$ https://$host;
-        }
-        # ====================================================
-
+    location /UWieTTcz { 
         # 指向你的 Xray 后端端口
-        proxy_pass http://127.0.0.1:10080; 
+        proxy_pass http://127.0.0.1:20442; 
         
         # ---------------- 通用反代标准配置 ----------------
         proxy_redirect off;
@@ -134,6 +184,7 @@ location /ray {
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 
         # ---------------- WebSocket 兼容层 ----------------
+        # 即使是 XHTTP，保留这部分也无妨，Nginx 会根据客户端请求自动处理
         proxy_set_header Upgrade $http_upgrade;
         proxy_set_header Connection "upgrade";
 
@@ -147,6 +198,7 @@ location /ray {
         proxy_send_timeout 3600s;
         proxy_read_timeout 3600s;
     }
+
 ```
 
 
